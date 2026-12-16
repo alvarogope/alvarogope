@@ -152,10 +152,4 @@ flowchart LR
 
 ---
 
-<div align="center">
-
-*Open to game development, software engineering and quantum computing roles.*
-
-</div>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9B5CF6,100:16161D&height=120&section=footer"/>
