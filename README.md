@@ -107,8 +107,8 @@ Quantum Amplitude Estimation compared against classical Monte Carlo for options 
 | Project | Description | Tech |
 |---|---|---|
 | [Titanic Survival Analysis](https://github.com/alvarogope/Titanic-Survival-Analysis) | Exploratory analysis of 891 passengers with chi-square tests of independence and a logistic regression model predicting survival at ~81% test accuracy | Python, pandas, SciPy, scikit-learn, seaborn |
-| [Game Dev Portfolio](https://github.com/alvarogope/portfolio) | Interactive portfolio site with an RPG-style About screen, Moon Knight bestiary and project system diagrams. [**Live**](https://w[...]
-| [SecureAI Coding Challenge Platform](https://github.com/alvarogope/SecureAI-Coding-Challenge-Platform) | AI-generated coding challenges with Clerk authentication, per-user history and daily quo[...]
+| [Game Dev Portfolio](https://github.com/alvarogope/portfolio) | Interactive portfolio site with an RPG-style About screen, Moon Knight bestiary and project system diagrams. [**Webpage**](https://www.alvarogomezgames.com)
+| [SecureAI Coding Challenge Platform](https://github.com/alvarogope/SecureAI-Coding-Challenge-Platform) | AI-generated coding challenges with Clerk authentication, per-user history and daily quota.
 | [Finance Tracker](https://github.com/alvarogope/Finance-Tracker) | CLI tool for logging, filtering and visualising personal finances | Python, pandas, Matplotlib |
 
 ---
