@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16161D,100:9B5CF6&height=220&section=header&text=Alvaro%20Gomez&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAl[...]">
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:16161D,100:9B5CF6&height=220&section=header&text=Alvaro%20Gomez&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=40&desc=Game%20Developer%20%7C%20Software%20Engineer%20%7C%20Quantum%20Computing&descAlignY=64&descSize=18"/> 
 
 <div align="center">
 
@@ -29,7 +29,7 @@ Game developer and engineer with an **MA in Game Development (Distinction)** fro
 <img src="https://skillicons.dev/icons?i=cpp,py,ts,js"/>
 
 **Game Development**<br/>
-<img src="https://skillicons.dev/icons?i=unreal,unity"/>
+<img src="https://skillicons.dev/icons?i=unreal,unity,rider"/>
 
 **Web & Backend**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,fastapi,tailwind,mysql,sqlite"/>
@@ -83,7 +83,7 @@ Hybrid quantum-classical stock allocation: QAOA selects the assets, scipy optimi
 <h3><a href="https://github.com/alvarogope/QuantumRisk" target="_blank" rel="noopener">QuantumRisk</a> </h3>
 Quantum Amplitude Estimation compared against classical Monte Carlo for options pricing and Value at Risk.
 <br/><br/>
-<a href="https://quantum-risk-z9ez.vercel.app" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Live%20Demo-22C55E?style=flat-square&logo=vercel&logoColor=white"/></a>
+<a href="https://quantum-risk-z9hq.vercel.app" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Live%20Demo-22C55E?style=flat-square&logo=vercel&logoColor=white"/></a>
 <a href="https://github.com/alvarogope/QuantumRisk" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white"/></a>
 <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white"/>
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/>
@@ -97,7 +97,7 @@ Quantum Amplitude Estimation compared against classical Monte Carlo for options 
 
 | Project | Description | Tech |
 |---|---|---|
-| [Quantum Toolkit](https://www.alvarogomezgames.com/moon-knight/engineering/quantum) *(Private & In Development. The link will send you to my portfolio page on quantum.)* | C++17 library of quantum game mechanics wrapping Quantum++ and Eigen. Density-matrix registers, gates, measurement.
+| [Quantum Toolkit](https://www.alvarogomezgames.com/moon-knight/engineering/quantum) *(Private & In Development. The link will send you to my portfolio page on quantum.)* | C++17 library of quantum game mechanics wrapping Quantum++ and Eigen. Density-matrix registers, gates, measurement. |
 | Medieval Jousting *(In Development)* | Side-on jousting game built in C++ with Enhanced Input | UE5, C++ |
 
 ---
@@ -107,8 +107,8 @@ Quantum Amplitude Estimation compared against classical Monte Carlo for options 
 | Project | Description | Tech |
 |---|---|---|
 | [Titanic Survival Analysis](https://github.com/alvarogope/Titanic-Survival-Analysis) | Exploratory analysis of 891 passengers with chi-square tests of independence and a logistic regression model predicting survival at ~81% test accuracy | Python, pandas, SciPy, scikit-learn, seaborn |
-| [Game Dev Portfolio](https://github.com/alvarogope/portfolio) | Interactive portfolio site with an RPG-style About screen, Moon Knight bestiary and project system diagrams. [**Live**](https://w[...]
-| [SecureAI Coding Challenge Platform](https://github.com/alvarogope/SecureAI-Coding-Challenge-Platform) | AI-generated coding challenges with Clerk authentication, per-user history and daily quo[...]
+| [Game Dev Portfolio](https://github.com/alvarogope/portfolio) | Interactive portfolio site with an RPG-style About screen, Moon Knight bestiary and project system diagrams. [**Live**](https://www.alvarogomezgames.com/) | Next.js, React, Three.js, TypeScript |
+| [SecureAI Coding Challenge Platform](https://github.com/alvarogope/SecureAI-Coding-Challenge-Platform) | AI-generated coding challenges with Clerk authentication, per-user history and daily quotas | Next.js, React, FastAPI, Python, PostgreSQL |
 | [Finance Tracker](https://github.com/alvarogope/Finance-Tracker) | CLI tool for logging, filtering and visualising personal finances | Python, pandas, Matplotlib |
 
 ---
