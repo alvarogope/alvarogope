@@ -15,9 +15,9 @@
 
 Game developer and engineer with an **MA in Game Development (Distinction)** from Kingston University, where my dissertation explored how quantum computing could reshape RPG mechanics. I work across three different kind of software:
 
-- 🎮 **Game development** - Unreal Engine 5 systems in C++ and Blueprints: combat, enemy AI, data-driven equipment, diegetic UI
-- 💻 **Software engineering** - full-stack web apps with FastAPI, React and Next.js, including authentication, databases and deployment
-- ⚛️ **Quantum computing** - QAOA optimisation, QUBO encoding and amplitude estimation with IBM Qiskit, plus a C++17 quantum mechanics library
+- **Game development** - Unreal Engine 5 systems in C++ and Blueprints: combat, enemy AI, data-driven equipment, diegetic UI
+- **Software engineering** - full-stack web apps with FastAPI, React and Next.js, including authentication, databases and deployment
+- **Quantum computing** - QAOA optimisation, QUBO encoding and amplitude estimation with IBM Qiskit, plus a C++17 quantum mechanics library
 
 ---
 
@@ -97,7 +97,7 @@ Quantum Amplitude Estimation compared against classical Monte Carlo for options 
 
 | Project | Description | Tech |
 |---|---|---|
-| [Quantum Toolkit](https://www.alvarogomezgames.com/) *(Private · In Development)* | C++17 library of quantum game mechanics wrapping Quantum++ and Eigen. Density-matrix registers, gates, measu[...]
+| [Quantum Toolkit](https://www.alvarogomezgames.com/moon-knight/engineering/quantum) *(Private & In Development. The link will send you to my portfolio page on quantum.)* | C++17 library of quantum game mechanics wrapping Quantum++ and Eigen. Density-matrix registers, gates, measurement.
 | Medieval Jousting *(In Development)* | Side-on jousting game built in C++ with Enhanced Input | UE5, C++ |
 
 ---
