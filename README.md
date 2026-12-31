@@ -97,7 +97,7 @@ Quantum Amplitude Estimation compared against classical Monte Carlo for options 
 
 | Project | Description | Tech |
 |---|---|---|
-| [Quantum Toolkit](https://www.alvarogomezgames.com/moon-knight/engineering/quantum) *(Private & In Development. The link will send you to my portfolio page on quantum.)* | C++17 library of quantum game mechanics wrapping Quantum++ and Eigen. Density-matrix registers, gates, measurement.
+| [Quantum Toolkit](https://www.alvarogomezgames.com/moon-knight/engineering/quantum) *(Private & In Development. The link will send you to my portfolio page on quantum.)* | C++17 library of quantum game mechanics wrapping Quantum++ and Eigen. Density-matrix registers, gates, measurement. | C++17, Quantum++ |
 | Medieval Jousting *(In Development)* | Side-on jousting game built in C++ with Enhanced Input | UE5, C++ |
 
 ---
